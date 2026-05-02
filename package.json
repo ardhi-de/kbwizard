@@ -1,6 +1,6 @@
 {
   "name": "kbwizard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CLI helper for creating Kan.bn cards from local JSON files",
   "type": "module",
   "bin": {
